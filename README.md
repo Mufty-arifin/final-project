@@ -1,5 +1,26 @@
-# Vue 3 + TypeScript + Vite
+# Travel Journal API / Frontend Documentation
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+## Table of Contents
+- [Authentication](#authentication)
+- [User](#user)
+- [Destination List](#destination-list)
+- [Destination Detail](#destination-detail)
+- [Cart](#cart)
+- [Transaction](#transaction)
+- [Upload Payment Proof](#upload-payment-proof)
+- [Transaction List](#transaction-list)
+- [Status](#status)
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+---
+
+
+| Feature                | Status    |
+| ---------------------- | --------- |
+| Authentication (Login) | ✅ Working |
+| User (Register)        | ✅ Working |
+| Destination List       | ✅ Working |
+| Destination Detail     | ✅ Working |
+| Add to Cart            | ✅ Working |
+| Create Transaction     | ⚠️ Error  |
+| Upload Payment Proof   | ⚠️ Error  |
+| Transaction List       | ⚠️ Error  |
